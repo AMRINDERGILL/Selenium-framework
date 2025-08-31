@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-31T18:49:44 IST" name="BVT Test Suite" finished-at="2025-08-31T18:51:39 IST" duration-ms="115059">
+  <suite started-at="2025-08-31T22:04:20 IST" name="BVT Test Suite" finished-at="2025-08-31T22:07:46 IST" duration-ms="206732">
     <groups>
     </groups>
-    <test started-at="2025-08-31T18:49:44 IST" name="BVT Suite" finished-at="2025-08-31T18:51:39 IST" duration-ms="115059">
+    <test started-at="2025-08-31T22:04:20 IST" name="BVT Suite" finished-at="2025-08-31T22:07:46 IST" duration-ms="206732">
       <class name="testcase.MyFirstTestFW">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:49:52 IST" name="setUp" finished-at="2025-08-31T18:50:47 IST" duration-ms="55315" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:04:26 IST" name="setUp" finished-at="2025-08-31T22:06:19 IST" duration-ms="112324" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:50:47 IST" name="LoginTest" data-provider="testdata" finished-at="2025-08-31T18:51:00 IST" duration-ms="13383" status="PASS">
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:06:19 IST" name="LoginTest" data-provider="testdata" finished-at="2025-08-31T22:06:41 IST" duration-ms="22160" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -27,15 +27,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:51:00 IST" name="tearDown" finished-at="2025-08-31T18:51:01 IST" duration-ms="580" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:06:41 IST" name="tearDown" finished-at="2025-08-31T22:06:48 IST" duration-ms="7228" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:51:01 IST" name="setUp" finished-at="2025-08-31T18:51:34 IST" duration-ms="32530" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:06:48 IST" name="setUp" finished-at="2025-08-31T22:07:32 IST" duration-ms="43991" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:51:34 IST" name="LoginTest" data-provider="testdata" finished-at="2025-08-31T18:51:39 IST" duration-ms="5688" status="PASS">
+        <test-method signature="LoginTest(java.lang.String,java.lang.String)[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:07:32 IST" name="LoginTest" data-provider="testdata" finished-at="2025-08-31T22:07:46 IST" duration-ms="13968" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -51,7 +51,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestFW@327514f]" started-at="2025-08-31T18:51:39 IST" name="tearDown" finished-at="2025-08-31T18:51:39 IST" duration-ms="166" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcase.MyFirstTestFW@7586beff]" started-at="2025-08-31T22:07:46 IST" name="tearDown" finished-at="2025-08-31T22:07:46 IST" duration-ms="292" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
